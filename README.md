@@ -1,5 +1,7 @@
 # Prowider – Lead Generation & Automatic Distribution System
 
+**Working live demo URL:** https://prowider-hub.vercel.app/
+
 A full-stack Next.js (TypeScript) + MongoDB (Mongoose) application that collects customer service enquiries, enforces database-level deduplication, automatically distributes each lead to **exactly 3 eligible providers** using mandatory + persistent round-robin rules, updates all open provider dashboards in real time via Server-Sent Events (SSE), and processes HMAC-signed, idempotent subscription payment webhooks.
 
 ---
